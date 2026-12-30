@@ -1,0 +1,1 @@
+Check authenticated 1 and 10-page documents, repeated request, 11 pages, size overflow, invalid signature, foreign origin and anonymous access. Check counters and private cleanup. Build frontend and run prior authentication checks.

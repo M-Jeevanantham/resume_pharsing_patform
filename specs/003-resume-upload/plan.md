@@ -1,0 +1,1 @@
+Use raw application/pdf requests, an opaque operation UUID and the existing SQLite write transaction. Bound concurrent admissions. Run the page count in a timed child process. Return only receipt state. Keep session ownership volatile. On restart discard unowned files. Resume upload counters survive restart. Filesystem and SQLite require compensation if counting fails.

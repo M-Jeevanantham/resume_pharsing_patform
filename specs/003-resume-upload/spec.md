@@ -1,0 +1,3 @@
+# F03 • Authenticated PDF upload
+
+Candidates select or drop one PDF, inspect its name locally, send it with progress and retry failures. Accept at most 5,000,000 bytes and ten pages. Authenticate and check origin and CSRF before streaming. Use a random temporary filename outside public storage. Count after private file write and database commit. One retained upload per session. Return the existing receipt for duplicate operations within a session. Cleanup on session loss or startup. Reject invalid inputs without changing recruitment outcomes. Classification and extraction belong to Phase 04 onward.
